@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section>
+<h1> CALCULADORA SIMPLE</h1>
+
+<input type="number" id="numero1" placeholder=" Numero1">
+<input type="number" id="numero2" placeholder=" Numero2">
+    <br>
+
+    <button onclick="sumar()">SUMAR</button>
+    <button onclick="restar()">RESTAR</button>
+    <button onclick="multiplicar()">MULTIPLICAR</button>
+    <button onclick="dividir()">DIVIDIR</button>
+  
+    <div id="resultado">RESULTADO: </div>
+<script>
+    function sumar() {
+        let n1 = parseFloat(document.getElementById("numero1").value) || 0;
+        let n2 = parseFloat(document.getElementById("numero2").value) || 0;
+        let resultado = n1 + n2;
+        document.getElementById("resultado").textContent = "RESULTADO = " + resultado;
+    }
+
+     function restar() {
+        let n1 = parseFloat(document.getElementById("numero1").value) || 0;
+        let n2 = parseFloat(document.getElementById("numero2").value) || 0;
+        let resultado = n1 - n2;
+        document.getElementById("resultado").textContent = "RESULTADO = " + resultado;
+    }
+
+    function multiplicar() {
+        let n1 = parseFloat(document.getElementById("numero1").value) || 0;
+        let n2 = parseFloat(document.getElementById("numero2").value) || 0;
+        let resultado = n1 * n2;
+        document.getElementById("resultado").textContent = "RESULTADO = " + resultado;
+    }
+
+    function dividir() {
+        const n1 = parseFloat(document.getElementById("numero1").value) || 0;
+        const n2 = parseFloat(document.getElementById("numero2").value) || 0;
+        if ( n2 === 0){
+
+            document.getElementById(`resultado`).innerText = `Error: Division por cero`;
+        } else{
+
+            const resultado = n1 / n2;
+            document.getElementById(`resultado`).innerText = `RESULTADO = ` + resultado;
+
+        }
+        
+    }
+
+
+
+
+
+</script>
+</section> 
+
+</body>
+</html>
